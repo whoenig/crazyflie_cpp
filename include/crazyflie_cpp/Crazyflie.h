@@ -108,6 +108,8 @@ public:
     MemoryTypeLEDMem  = 0x17,
     MemoryTypeApp     = 0x18,
     MemoryTypeDeckMem = 0x19,
+    MemoryTypeDeckCtrlDFU = 0x20,
+    MemoryTypeDeckCtrl = 0x21,
   };
 
   struct MemoryTocEntry {
