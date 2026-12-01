@@ -270,7 +270,7 @@ struct crtpMemoryGetInfoResponse
   {
     return p.port() == 4 &&
            p.channel() == 0 &&
-           p.payloadSize() == 15 &&
+           p.payloadSize() >= 15 &&
            p.payloadAt<uint8_t>(0) == 2;
   }
 
